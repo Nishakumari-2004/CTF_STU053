@@ -1,0 +1,20 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Virtual Environment (Crucial: Do not upload this!)
+venv/
+env/
+
+# VS Code settings (Optional, keeps your personal settings private)
+.vscode/
+
+# Large Data Files (Prevent uploading huge CSVs)
+*.csv
+reviews.csv
+books.csv
+dataset.csv
+
+# System files
+.DS_Store
+Thumbs.db
